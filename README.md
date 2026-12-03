@@ -21,8 +21,8 @@
 
 
 
-**Frontend** | HTML5, CSS, JavaScript |
-**Backend** | Node.js, Express.js | 
+**Frontend** | HTML5, CSS, JavaScript | <br>
+**Backend** | Node.js, Express.js | <br>
 **Veritabanı** | SQLite |
 
 ## Drive linki
