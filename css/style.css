@@ -1,6 +1,7 @@
 body{
-    background-color: #0a1323;
+    background-color: #070E1B;
     color: #DBE5FF;
+    font-family: 'Roboto flex';
 }
 
 
@@ -9,20 +10,72 @@ h1{
     font-weight: bolder;
 }
 
+.logo{
+    height: 50px;
+    vertical-align: middle;
+}
+
+.baslik{
+    margin-top: 0px;
+    margin-bottom: 0px;
+}
+
+.slogan{
+    margin: 0px;
+}
+
+.description{
+    margin-top: 0px;
+    font-weight: bold;
+    font-size: larger;
+}
+
+
+hr{
+    background-color: #3A4863;
+    border-radius: 10px;
+    border: none;
+    height: 2px;
+}
+
+.link{
+    color: #d6e3ff;
+}
+
 textarea{
     height: 200px;
-    width: 400px;
-    border-radius: 12.5px;
+    width: 600px;
+    border-radius: 6px;
+    background-color: #17263F;
+    color: #DBE5FF;
+    font-size: large;
+    border: none;
+    outline: none;
+    padding-left: 5px;
+    padding-top: 3px;
+    padding-right: 5px;
+    padding-bottom: 3px;
 }
 
 .paylas{
     background-color: #aac7ff;
     border: none;
     color: #0a305f;
-    height: 30px;
-    width: 70px;
-    border-radius: 15px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    padding-left: 15px;
+    padding-right: 15px;
+    border-radius: 20px;
     font-weight: 400;
     font-style: normal;
     cursor: pointer;
+    transition: opacity 0.8s;
+}
+
+.paylas:hover{
+    opacity: 0.8;
+}
+
+.paylas:active{
+    opacity: 0.5;
 }

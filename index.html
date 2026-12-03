@@ -5,6 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Flex:opsz,wght,XOPQ,XTRA,YOPQ,YTDE,YTFI,YTLC,YTUC@8..144,100..1000,96,468,79,-203,738,514,712&display=swap" rel="stylesheet">
+
     <link rel="stylesheet" href="css/style.css">
 
     <title>HızlıMetin</title>
@@ -12,15 +16,42 @@
 
 <body>
 
+    <div style=
+    "margin-top: 10px;
+    display: grid;
+    grid-template-columns: 50px 1000px 1fr;">
+        <div>
+            <img src="images/paste.png" alt="error image not found" class="logo">
+        </div>
+        <div>
+            <h1 class="baslik">HızlıMetin</h1>
+            <p class="slogan">İstediğiniz metin veya kodu paylaşabildiğiniz site</p>
+        </div>
+        <div style="margin-top: 35px;">
+            <a href="about.html" class="link">hakkımda</a> 
+        </div>    
+    </div>
 
-    <h1>HızlıMetin</h1>  
-    <p>İstediğiniz metin veya kodu paylaşabildiğiniz site</p>
+    <hr>
 
-    <a href="about.html">hakkımda</a> <hr>
+    <div style=
+    "margin-top: 30px;
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    column-gap: 20px;">
+        <div>
+            <p class="description">
+                Kodlarını ve notlarını karmaşık adımlarla uğraşmadan paylaş. Metnini yapıştır, sana özel bağlantıyı oluştur ve tek tıkla istediğin kişiye gönder.
+            </p>
+        </div>
 
-    <textarea name="" id=""></textarea> <br>
-    <button class="paylas">Paylaş</button>
+        <div>
+            <textarea name="" id="code-input" placeholder="Kodunuzu veya metninizi buraya yapıştırın..."></textarea> <br>
+            <button class="paylas" id="save-btn">Paylaş</button>
+        </div>
+    </div>
+    <p id="status-message"></p>
 
-
+    <script src="app.js"></script>
 </body>
 </html>
